@@ -59,3 +59,10 @@ An application for recording and managing shared expenses, helping users keep tr
 - **GitHub username:** [chit-hmue-than-thar](https://github.com/chit-hmue-than-thar)
 
 A responsive ASP.NET Core web application for fine-dining food ordering and table reservations, featuring customer accounts, a persistent cart, dynamic portion pricing, table availability, and KBZPay or WavePay payment verification.
+
+### [Angels Adoption Agency — Dog Shelter Management System](https://github.com/DepressoLofi/Angels-Adoption-Agency-Project)
+
+- **Contributor:** David MgMg
+- **GitHub username:** [DepressoLofi](https://github.com/DepressoLofi)
+
+A .NET 10 and SQL Server application for managing shelter dogs and adoptions, with admin workflows, user accounts, dog-product ecommerce, shopping carts, and KPay or cash-on-delivery payments.
