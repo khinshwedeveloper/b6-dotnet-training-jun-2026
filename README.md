@@ -52,3 +52,10 @@ A recipe-sharing website where users can browse recipes, save favorites, and pub
 - **GitHub username:** [Tsukuna](https://github.com/Tsukuna)
 
 An application for recording and managing shared expenses, helping users keep track of costs shared with other people.
+
+### [FLAVORIA — Fine Dining Food Ordering & Table Reservation System](https://github.com/chit-hmue-than-thar/FineDineIn-Food-Ordering-Table-Reservation-System)
+
+- **Contributor:** Chit Hmue Than Thar
+- **GitHub username:** [chit-hmue-than-thar](https://github.com/chit-hmue-than-thar)
+
+A responsive ASP.NET Core web application for fine-dining food ordering and table reservations, featuring customer accounts, a persistent cart, dynamic portion pricing, table availability, and KBZPay or WavePay payment verification.
